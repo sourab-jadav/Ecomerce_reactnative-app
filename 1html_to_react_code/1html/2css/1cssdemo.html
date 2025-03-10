@@ -1,0 +1,59 @@
+
+<!-- 
+ 1. inline
+ 2. Internet
+ 3. external
+ 
+ 1 inline
+        <h1 style= "text-align:center;">
+
+            - it is used to style only a specidfic html element
+
+
+  2 . internal
+            - it is general used to style a single page 
+            - it is written in the html file using <style tag
+
+
+        <style>
+            h1{}- to a specific tag 
+            .class{} = class can be created 
+            #id{} - id can be created 
+
+        </style>
+
+  3. External
+        - we need to write a seperate .css file and include the  particular file in the HTML file using <link> tag in the head section.
+ -->
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming and CSS Demo</title>
+<style>
+    body{
+        margin-top: 20px;
+        margin-left: 100px;
+        background-color: aqua;
+        color: blue;
+    }
+ </style>
+ </head>
+ 
+ <body>
+    <h1>This page uses  and &lt; &gt; script tags</h1>
+    <button onclick="changeColor()">changeColor</button>
+    <script>
+        // script tag can be used for many task 
+        // the ideal place to place thte script tag is at the end
+        // you can use as many script tag as you want.
+        function changeColor(){
+            document.body.style.color="tomato"; //not working
+            // document.write("Hello...working..");
+
+        }
+    </script>
+ </body>
+ </html>

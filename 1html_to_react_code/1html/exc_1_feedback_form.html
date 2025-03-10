@@ -1,0 +1,45 @@
+<!--feedback form-->
+
+<!--Name Id email
+Rate your experience -- use radio for excellent good average poor
+Areas of Improvement -- specify the required values using the checkbox
+additional comments -- users should be able to write it
+submit bottom
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" style="text-align: center;">
+        <h1 style="text-align: center;">Feedback</h1>
+        <label for="name">Name: </label>
+        <input type="text" id="name">
+        <br>
+        <label for="email">Email: </label>
+        <input type="text" id="email" required placeholder="abc@gmail.com">
+        <br>
+        <br>
+        <label for="experience">Experience :</label>
+        <br>
+        <input type="radio" name="experience" id="experience">Good 
+        <input type="radio" name="experience" id="experience">Average 
+        <input type="radio" name="experience" id="experience">Excellent 
+        <br>
+        <br>
+        <label for="AOI">Areas Of Improvment :</label><br>
+        <input type="checkbox" name="AOI" id="" >opt1 
+        <input type="checkbox" name="AOI" id="">opt2
+        <br>
+        <br>
+        <label for="textarea">Additional Comments :</label><br>
+        <textarea name="textarea" id="textarea" cols="30" rows="5"></textarea><br>
+        <input type="reset" value="Reset">
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

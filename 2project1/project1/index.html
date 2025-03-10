@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bubble Consult</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@359&display=swap");
+      /* blue color : #1971c2 */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background-color: #f9f9f9;
+      }
+      .page-1 {
+        /* border: 2px solid black; */
+        height: 100vh;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        background-color: #fff;
+      }
+      header > ul {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      header nav img {
+        /* display: inline-block; */
+        margin-left: 24px;
+      }
+      header ul li {
+        list-style: none;
+        font-size: small;
+        font-family: sans-serif;
+      }
+      header ul li:last-child {
+        background-color: #1971c2;
+        padding: 15px;
+        color: white;
+      }
+      /* Hero section  */
+
+      .hero-section {
+        display: flex;
+        text-align: center;
+        gap: 14px;
+        margin: 20px;
+        background-color: #fff;
+        padding: 40px;
+      }
+      .hero-section h1 {
+        font-size: 40px;
+      }
+      .hero-section:nth-child(2) {
+        font-family: "Quicksand", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 359;
+        font-style: normal;
+      }
+      .hero img {
+        width: 65%;
+      }
+      .hero-btn {
+        padding: 10px 26px;
+        border-radius: 39px;
+        border-style: initial;
+        font-family: sans-serif;
+      }
+      .hero-btn:first-child {
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        color: black;
+        background-color: white;
+      }
+      .hero-btn:nth-child(2) {
+        background-color: #1971c2;
+        color: white;
+      }
+      .hero-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 24px;
+      }
+
+      /* styling the brands */
+      .brands {
+        padding: 20px;
+        display: flex;
+        justify-content: space-around;
+      }
+      .brands img {
+        display: inline-block;
+        align-self: center;
+      }
+
+      /* page 2 styling here */
+    .page-2{
+        display: flex;
+        background-color: white;
+        overflow: hidden;
+    }
+    .page2-left{
+        padding: 20px;
+
+    }
+    /* .page2-right img{
+    } */
+
+    /* page 3 */
+    .page-3{
+        padding: 60px;
+    }
+    .page-3 h2{
+        text-align: center;
+        font-family: "Quicksand", sans-serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+        font-size: 30px;
+        font-weight: bold;
+        margin-bottom: 28px;
+
+    }
+    .page-3 .container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        font-family: "Quicksand";
+        gap: 20px 20px;
+        margin-left: 100px;
+        margin-right: 100px;
+    }
+    .page-3 .container > div{
+        background-color: white;
+        padding: 20px;
+        display: flex;
+        gap: 20px;
+        border-radius: 15px;
+    }
+    .page-3 .container >div >div{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .page-3 .container img{
+        object-fit: none;
+        align-self: flex-start;
+    }
+    .page-3 h4{
+      font-size: 12px;
+    }
+    /* page 4 */
+    .contact-us > div{
+        font-family: "Quicksand";
+        text-align: center;
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        gap: 20px;
+        padding-left: 154px;
+        padding-bottom: 0;
+    }
+    .contact-us input{
+        background-color: #f9f9f9;
+        border-style: none;
+        border-radius: 5px;
+        font-size: 20px;
+        padding: 15px;
+    }
+    .page-4{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        gap: 30px;
+    }
+
+    /* page 5 */
+    .page-5{
+        font-family: "Quicksand";
+    }
+    .page-5 .catalog{
+        display: flex;
+        justify-content: space-around;
+        padding-bottom: 80px;
+    }
+    .page-5 .catalog img{
+        max-width: 100%;
+        height: 400px;
+    }
+    /* page 6 */
+    .page-6{
+        font-family: "Quicksand";
+        background-color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+        gap: 80px;
+    }
+    .page-6 .thumbsup{
+        height: 237px;
+
+    }
+    /* page 7 styling */
+    .page-7{
+      padding: 54px 8px;
+    }
+    .page-7 .container{
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+    }
+
+    .page-7 .container img{
+      height: 252px;
+    }
+    /* page 8 */
+    .page-8{
+      display: flex;
+      font-family: Arial, Helvetica, sans-serif;
+      justify-content: space-between;
+      padding: 40px;
+      background-color: white;
+    }
+    .page-8 p,.page-8 li{
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .flex-column-align{
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .flex-row-align{
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 4px;
+    }
+    /* footer */
+
+    footer{
+      padding: 20px;
+      display: flex;
+      background-color: white;
+      justify-content: space-between;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12px;
+    }
+
+    </style>
+  </head>
+  <body>
+    <div class="page-1">
+      <header> 
+        <nav>
+          <img src="./images/img_txt.png" alt="logo of website" />
+        </nav>
+        <ul>
+          <li>PROJECTS</li>
+          <li>SERVICES</li>
+          <li>ABOUT US</li>
+          <li>BLOG</li>
+          <li>SHOP</li>
+          <li>PAGES</li>
+          <li>GET IN TOUCH</li>
+        </ul>
+      </header>
+      <section class="hero-section">
+        <div class="hero">
+          <img src="./images/rect_img.png" alt="hero of website" />
+        </div>
+        <div class="hero-content">
+          <img src="./images/img_txt.png" alt="logo of website" />
+          <h1>
+            Take Your Business To The <br />
+            Next Level
+          </h1>
+          <div>
+            <button class="hero-btn">Get Quote</button>
+            <button class="hero-btn">Contact Us</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <hr />
+    <div class="brands">
+      <span style="display: inline-block; align-self: center;font-family: sans-serif;" >BRANDS WE'VE WORKED WITH</span >
+      <hr />
+      <img src="./images/super_food.jpg" alt="super food" />
+      <img src="./images/creative_logo.png" alt="createive logo" />
+      <img src="./images/In_motion_logo.png" alt="In_motion_logo" />
+      <img src="./images/In_motion_logo.png" alt="in In_motion_logo " />
+      <img src="./images/abstract.jpg" alt="abstract image" />
+      <img src="./images/invision.png" alt="invision image" />
+    </div>
+    <hr />
+    <div style="height: 20px"></div>
+    <div class="page-2">
+            <div class="page2-left" >
+                <img src="./images/creative bubble.jpg" alt="">
+            </div>
+            <div class="page2-right" >
+                <img src="./images/bubble_drop.png" alt="this is the bubble_drop">
+            </div>
+    </div>
+    <div class="page-3">
+        <h2>Our Services</h2>
+        <div class="container">
+            <div>
+                <img src="./images/service2.png" alt="here is image">
+                <div>
+                    <h3>BRAND STRATEGY</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Optio quis repellat laudantium fugit!</p>
+                    <h4>MORE INFORMATION</h4>
+                </div>
+            </div>
+            <div>
+                <img src="./images/service2.png" alt="here is image">
+                <div>
+                    <h3>BRAND DESIGN</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Optio quis repellat laudantium fugit!</p>
+                    <h4>MORE INFORMATION</h4>
+                </div>
+            </div>
+            <div>
+                <img src="./images/service2.png" alt="here is image">
+                <div>
+                    <h3>BRAND STRATEGY</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Optio quis repellat laudantium fugit!</p>
+                    <h4>MORE INFORMATION</h4>
+                </div>
+            </div>
+            <div>
+                <img src="./images/service2.png" alt="here is image">
+                <div>
+                    <h3>BRAND STRATEGY</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Optio quis repellat laudantium fugit!</p>
+                    <h4>MORE INFORMATION</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-4">
+        <div class="contact-us">
+            <div >
+                <h2>Contact Us</h2>
+                <div>
+                    <h4>Drop Your Contact Details</h4>
+                    <div style="display: flex;align-items: center; gap: 10px;">
+                        <div style="display: flex;align-items: center;padding: 15px;background-color: #f9f9f9;gap: 5px; ">
+                            <img src="./images/arrow_drop_down.png" alt="this is arrow drop down">
+                            <img src="./images/american_flag.png" alt="this is american_flag">
+                            <div>+1</div>
+                        </div>
+                        <input style="margin-bottom: 10px;" type="number" placeholder="*****">
+                    </div>
+                    <div style="display: flex;align-items: center; gap: 10px;">
+                        <div
+                            style="display: flex;padding: 15px;background-color: #f9f9f9;align-items: center; font-family: Quicksand;font-weight: bold;color: grey;gap: 8px;">
+                            <img src="./images/mail.png" alt="This is email">
+                            <div>Email</div>
+                        </div>
+                        <input type="email" placeholder="*****@***">
+                    </div>
+                </div>
+                <div>
+                    <h4>Write us a messsage</h4>
+                    <p style="background-color: #f9f9f9; padding: 10px; width: 400px;">Lorem ipsum dolor sit amet consectetur
+                        adipisicing elit. Assumenda nobis natus
+                        incidunt laborum sapiente doloribus.</p>
+                </div>
+                <button class="hero-btn"
+                    style="font-family: Quicksand; font-weight: bold; color: white; background-color: black;">Submit</button>
+            </div>
+        </div>
+        <div style="align-self: flex-start;margin-left: auto;">
+            <img style="height: 400px;" src="./images/angle-bubble.png" alt="this is angle bubble">
+        </div>
+    </div>
+    <div class="page-5">
+        <h3 style="text-align: center;margin-top: 80px;margin-bottom: 40px; font-size: x-large;">The Bubble Team</h3>
+        <div class="catalog">
+            <img src="./images/image1-frame.png" alt="this is image 1">
+            <img src="./images/image2-frame.png" alt="this is image 2">
+            <img src="./images/image3-frame.png" alt="this is image 3">
+        </div>
+    </div>
+    <div class="page-6">
+        <div>
+            <img class="thumbsup" src="./images/msg-icon.png" alt="this is message icon">
+        </div>
+        <div>
+            <h3 style="text-align: center; margin-bottom: 20px; font-size: x-large;">Testimonials</h3>
+            <img  style="background-color: #1971c2;padding: 20px;border-radius: 10px;" src="./images/template-1.png" alt="this is template one">
+        </div>
+    </div>
+    <div class="page-7">
+      <h3 style="text-align: center; margin-bottom: 20px; font-size: x-large; font-family: Quicksand;">Blogs & Articles</h3>
+      <div class="container">
+          <div>
+            <img src="./images/blog1.png" alt="this is blog1">
+            <p>Lorem ipsum dolor sit amet.</p>
+          </div>
+          <div><img src="./images/blog2.png" alt="this is blog2">
+            <p>Lorem ipsum dolor sit amet.</p>
+          </div>
+          <div><img src="./images/blog3.png" alt="this is blog3">
+            <p>Lorem ipsum dolor sit amet.</p>
+          </div>
+      </div>
+    </div>
+    <div class="page-8">
+      <div style="width: 400px;">
+        <h2 style="margin-bottom: 15px;">Logo</h2>
+        <div class="flex-column-align">
+          <p>Join our newsletter to stay up to date on features and releases</p>
+          <div>
+            <input style="padding: 10px;border: 2px solid grey;" type="email" placeholder="Enter Your email">
+            <button style="padding: 10px; border: 2px solid grey;background-color: white;">Subscribe</button>
+          </div>
+          <p>By subscribing you agree to with our <u>Privacy Policy</u> and provide consent to receive updates from our
+            company</p>
+        </div>
+      </div>
+      <div style="display: flex;gap: 20px;">
+        <div>
+          <p style="font-weight: 800; margin-bottom: 15px;">Column One</p>
+          <ul style="list-style: none;" class="flex-column-align">
+            <li>Link One</li>
+            <li>Link Two</li>
+            <li>Link three</li>
+          </ul>
+        </div>
+        <div>
+          <p style="font-weight: 800; margin-bottom: 15px;">Column Two</p>
+          <ul style="list-style: none;" class="flex-column-align">
+            <li>Link One</li>
+            <li>Link Two</li>
+            <li>Link three</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <p style="font-weight: 800;margin-bottom: 15px;">Follow Us</p>
+        <ul style="list-style: none;" class="flex-column-align">
+          <li class="flex-row-align">&nbsp;<img src="./images/facebook.png" alt="this is facebook image">&nbsp;<span>Facebook</span>
+          </li>
+          <li class="flex-row-align"><img src="./images/Instagram.png" alt="this is instagram image"><span>Instagram</span>
+          </li>
+          <li class="flex-row-align"><img src="./images/Twitter.png" alt="this is Twitter image"><span>Twitter</span></li>
+          <li class="flex-row-align"><img src="./images/LinkedIn.png" alt="this is LinkedIn image"><span>Linkedin</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <hr>
+    <footer>
+      <p>&copy;2022, All right reserved.</p>
+      <div style="display: flex; gap: 20px;">
+        <u>Privacy Policy</u>
+        <u>Terms of Service</u>
+        <u>Cookies Settings</u>
+      </div>
+    </footer>
+  </body>
+</html>

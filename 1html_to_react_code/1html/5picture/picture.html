@@ -1,0 +1,40 @@
+<!-- 
+- the picture tag is similar to img tag
+- the picture element provides the flexibility by allowing multiple source elements for the same resource,which can adapt based on a media query 
+or image type support 
+- resolution switching 
+- Image rendering 
+- control
+
+two sub elements are supported by picture 
+
+source 
+img
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demonstrating picutre element</title>
+</head>
+<body>
+    <h1>demonstrating picture element</h1>
+    <img src="s1.jpg" alt="Image of Sachin Tendulakar " width="300" height="300">
+    <br>
+    <br>
+    <picture>
+        <!-- this is <=600px -->
+        <source srcset="acc.png" media="(max-width:600px)" />
+
+        <!-- this is <=601px -->
+        <source srcset="s2.jpg" media="min-width:601px"/>  
+
+        <img src="s1.jpg" alt="Responsive Image" width="600" height="400"/>
+        <!-- <source media="(min-width: 601px)" srcset="s2.jpg"> -->
+    </picture>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!-- 
+non-semantic tags:
+- they tell us nothing about their content
+- so it becomes less readable compared to semantics for all the stack holders
+
+e.g. div, span etc tags
+
+<nav> - it will represent a section of a page whose purpose is to provide navigation links
+<article>  - it represents a self contained composition in a document page applicatoin or site.
+<header> - generally used to define the introductory content or the navigation links.
+<footer> - it defines the footer of a page or a section
+<aside> - it represents content connected indirectly to main content.
+<section> - it represents a  standalone section of functionality contained within an html
+document  it generally groups related content under a single theme.
+
+<main> - it generally represent the main part or the core area of the html document.
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>semantics demo</title>
+</head>
+<body>
+    <header>
+        <h1>My Website</h1>
+    </header>    
+    <nav>
+        <a href="#">Home</a>&nbsp;&nbsp;
+        <a href="#">about</a>&nbsp;&nbsp;
+        <a href="#">content</a>&nbsp;&nbsp;
+        <a href="#">Career</a>&nbsp;&nbsp;
+    </nav>
+    <main>
+        <article>
+            <hgroup>
+                <h2>Main Article Title</h2>
+                <h3>Subtle or Summary of the Article</h3>
+            </hgroup>
+            <section>
+                <h3>section 1:Introduction</h3>
+                <p>
+                    This is the introduction sSection of the article it provides us an overview of the topic disscued in the article 
+                </p>
+            </section>
+            <!-- section 2 -->
+            <section>
+            <h3>Section 2 : Main Content</h3>
+             <p>
+                This is the main content of the article . It goes into the details about the subject matter, providing the valuable information
+            </p>   
+            </section>
+            <!-- section 3 -->
+            <section>
+            <h3>Section 3 : conclusion</h3>
+             <p>
+                This is the Conclusion of the article , it summarizes the main points 
+                discusssed in the article
+             </p>   
+            </section>
+        </article>
+        <!-- Aside for Additional Information -->
+         <aside>
+            <h3>Related Links</h3>
+            <a href="#">Related Article 1</a>&nbsp;&nbsp;
+            <a href="#">Related Article 2</a>&nbsp;&nbsp;
+            <a href="#">Related Article 3</a>&nbsp;&nbsp;
+         </aside>
+         <!-- footer -->
+         <footer>
+            <p>2024 My Website. All rights reserved</p>
+         </footer>
+    </main>
+</body>
+</html>

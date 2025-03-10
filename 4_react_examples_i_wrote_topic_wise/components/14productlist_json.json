@@ -1,0 +1,28 @@
+{"products":[
+    {
+        "id":1,
+        "name":"mobile",
+        "price":50000,
+        "rating":2,
+        "instock":true,
+        "category":"Electronics"
+    },
+    {
+        "id":2,
+        "name":"chair",
+        "price":5000,
+        "rating":2,
+        "instock":true,
+        "category":"furniture"
+    },
+    {
+        "id":3,
+        "name":"Tshirt",
+        "price":5000,
+        "rating":2,
+        "instock":true,
+        "category":"apparel"
+    }
+    
+]
+}

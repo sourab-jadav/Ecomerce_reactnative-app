@@ -1,0 +1,164 @@
+
+
+<!-- 
+text properties are used in css to format the text specified
+
+properties
+
+color
+text-align
+text-decoration
+text-transform
+word-spacing
+text-shadow
+letter-spacing
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+            color: #333;
+        }
+        h1{
+            text-align: center;
+            color: #4caf50;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            /* horizontal vertical level-of-blur  
+             0.3 here defines the opacity
+             */
+             margin-bottom: 40px;
+        }
+        p{
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .example{
+            background-color: #fff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-left: 5px solid #4caf50;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+        .example .title{
+            font-size: 20px;
+            font-weight: bold;
+            color: #4caf50;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .text-color{
+            color: #ff5722;
+        }
+        .text-align{
+            text-align: right;
+        }
+        .text-transform{
+            text-transform: capitalize;
+
+        }
+        .text-decoration{
+            text-decoration: line-through double red;
+        }
+        .letter-spacing{
+            letter-spacing: 2px;
+        }
+        .word-spacing{
+            word-spacing: 10px;
+
+        }
+        .text-indent{
+            text-indent: 20px;
+        }
+
+        /* by default line height it is 1.6 in text */
+    
+        .letter-spacing{
+            letter-spacing: 4px;;
+        }
+    /* text shadow : offsetx offsety radius color (radius and color are optional)*/
+    </style>
+</head>
+<body>
+<h1>CSS Text Properties Demonstration</h1>
+ 
+    <div class="example">
+      <div class="title">Text Color</div>
+      <p class="text-color">
+        This text is colored using the <code>color</code> property.
+      </p>
+    </div>
+ 
+    <div class="example">
+      <div class="title">Text Alignment</div>
+      <p class="text-align">
+        This text is centered using the <code>text-align</code> property.
+      </p>
+    </div>
+ 
+    <div class="example">
+      <div class="title">Text Decoration</div>
+      <p class="text-decoration">
+        This text is underlined with a dotted line using the
+        <code>text-decoration</code> property.
+      </p>
+    </div>
+ 
+    <div class="example">
+      <div class="title">Text Transform</div>
+      <p class="text-transform">
+        this text is capitalized using the <code>text-transform</code> property.
+      </p>
+    </div>
+ 
+    <div class="example">
+      <div class="title">Text Indent</div>
+      <p class="text-indent">
+        This paragraph has the first line indented by 50px using the
+        <code>text-indent</code> property.
+      </p>
+    </div>
+ 
+    <div class="example">
+      <div class="title">Line Height</div>
+      <p>
+        This paragraph has a line height of 1.6, which increases the space
+        between lines of text using the <code>line-height</code> property.
+      </p>
+    </div>
+ 
+    <div class="example">
+      <div class="title">Letter Spacing</div>
+      <p class="letter-spacing">
+        This text has increased letter spacing using the
+        <code>letter-spacing</code> property.
+      </p>
+    </div>
+ 
+    <div class="example">
+      <div class="title">Word Spacing</div>
+      <p class="word-spacing">
+        This text has increased word spacing using the
+        <code>word-spacing</code> property.
+      </p>
+    </div>
+ 
+    <div class="example">
+      <div class="title">Text Shadow</div>
+      <h2 style="text-shadow: 0px 0px 5px magenta">
+        This heading has a shadow using the <code>text-shadow</code> property.
+      </h2>
+    </div>
+</body>
+</html>
+
+

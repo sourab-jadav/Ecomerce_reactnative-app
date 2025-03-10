@@ -1,0 +1,84 @@
+export interface Product{
+    id:number,
+    name:string,
+    price:number,
+    rating:number,
+    instock:boolean,
+    category:string
+}
+ 
+export let produclist:Product[]=[
+    {
+        id:1,
+        name:"mobile",
+        price:50000,
+        rating:3.5,
+        instock:true,
+        category:"Electronics"
+    },
+    {
+        id:2,
+        name:"chair",
+        price:5000,
+        rating:4,
+        instock:false,
+        category:"furniture"
+    },
+    {
+        id:3,
+        name:"table",
+        price:5000,
+        rating:4,
+        instock:false,
+        category:"furniture"
+    },
+    {
+        id:4,
+        name:"laptop",
+        price:5000,
+        rating:4,
+        instock:false,
+        category:"electronics"
+    },
+]
+
+/**
+ * next
+ */
+export let sectionproducts=[
+    {title:"electronics",
+    data:[{
+        id:1,
+        name:"mobile",
+        price:50000,
+        rating:2,
+        instock:true,
+        category:"Electronics"
+    },{
+        id:2,
+        name:"laptop",
+        price:5000,
+        rating:4,
+        instock:true,
+        category:"electronics"
+    },]
+},
+
+{title:"furniture",
+    data:[{
+        id:1,
+        name:"table",
+        price:5000,
+        rating:2,
+        instock:true,
+        category:"furniture"
+    },{
+        id:2,
+        name:"table",
+        price:5000,
+        rating:4,
+        instock:true,
+        category:"furniture"
+    },]
+}
+]

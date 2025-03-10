@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* combinator selector it gets applied to all the child of the specefic parent */
+        div p{
+            background-color: aqua;
+            padding: 10px;
+            color: tomato;
+        }
+
+        /* if we want to apply only to the direct child of the parent we can use > symbol */
+        ol > li{
+            color: tomato;
+            font-size: 20px;
+        }
+        /* for child selector we use > symbol
+           for descendent selector we use ' '
+         */
+    
+
+         /* attribute selector */
+
+         a[title]{
+            color: tomato;
+         }
+
+         
+    </style>
+</head>
+<body>
+    <div>
+        <p>it will get applied over here</p>
+        <p>As we are doing descendent selector</p>
+    </div>
+    <ol class="myclass">
+        <li>sachin</li>
+        <li>dravid</li>
+        <li>pant</li>
+        <li>laxman</li>
+        <li>bumrah</li>
+    </ol>
+    <p>it will not have any effect</p>
+    <a href="#" title="">
+        Attribute selector
+    </a>
+</body>
+</html>

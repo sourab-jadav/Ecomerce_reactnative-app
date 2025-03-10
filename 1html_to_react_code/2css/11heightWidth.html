@@ -1,0 +1,86 @@
+<!-- 
+It is used to control the size of the elements on a web page
+
+width - horizontol space of an element
+height - vertical space of an element
+max-width, min-width- maximum horizontal and minimum horizontol space an element can acquire 
+max-height
+-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            background-color: black;
+        }
+        h1{
+            text-align: center;
+            color: #333;
+        }
+        .box-fixed{
+            width: 200px;
+            height: 150px;
+            background-color: tomato;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 20px auto;
+        }
+        .box-percentage{
+            width: 50%;
+            height: 20%;
+            background-color: lightskyblue;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+            margin: 20px auto;
+        }
+        .box-auto{
+            width: auto;
+            height: auto;
+            background-color: lightgreen;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+            margin: 20px auto;
+
+        }
+
+        .box-minmax{
+            width: 100px;
+            height: 100px;
+            min-width: 150px;
+            min-height: 100px;
+            max-width: 600px;
+            max-height: 600px;
+            background-color: magenta;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 20px auto;
+            /* we have auto ,hidden, visible,scroll options for overflow */
+            overflow: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>css height and width demo</h1>
+    <div class="box-fixed">This box has a fixed width and height</div>
+    <div class="box-percentage">This box has width and height set as a percentage of its parent</div>
+    <div class="box-auto">this is box automatic width and height,adjusting to the content</div>
+    <div class="box-minmax">this box has a minimum and maximum width and height
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. A fugit tempore unde inventore veniam itaque id perferendis expedita dolorum adipisci.
+
+    </div>
+</body>
+</html>

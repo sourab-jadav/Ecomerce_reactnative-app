@@ -1,0 +1,31 @@
+<!-- 
+  creating the elements
+  adding the content inside the element
+  appending a child inside the upper element
+  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM use</title>
+</head>
+<body>
+    <ul id="mylist">
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+    <button id="add">Add Item</button>
+    <script>
+        let lst=document.getElementById("mylist")
+        let bt=document.getElementById("add")
+
+        bt.addEventListener('click',()=>{
+            let ni=document.createElement('li')
+            ni.textContent='Item'
+            lst.appendChild(ni)
+        })
+    </script>
+    
+</body>
+</html>

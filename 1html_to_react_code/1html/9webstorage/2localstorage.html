@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>localstorage</title>
+    <script>
+        function clickCounter(){
+            // here clickcount is the variable created in the localStorage 
+            if(typeof(Storage)!="undefined"){
+            if(localStorage.clickcount){
+                localStorage.clickcount=Number(localStorage.clickcount)+1;
+            }else{
+                localStorage.clickcount=1;
+            }
+            console.log(typeof localStorage);
+            
+            console.log(localStorage.clickcount);
+            
+            document.getElementById("result").innerHTML="You have clicked the button "+localStorage.clickcount+" time(s) in the localStorage";
+            }else{
+                document.getElementById("result").innerHTML="sorry ,your brwoser does not support web storage"
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>localStorage storage api</h1>
+    <button onclick="clickCounter()">click me</button>
+    <div id="result"> </div>
+    <p>click the button to see the counter increased</p>
+    <p>close the browser of the window and try again, the counter will get reset</p>
+
+
+</body>
+</html>

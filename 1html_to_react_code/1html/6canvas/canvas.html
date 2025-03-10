@@ -1,0 +1,73 @@
+<!-- 
+    Canvas
+    - canvas element in HTML5 is a versatile container for dynamic, interactive graphics
+    - It provides us space to draw graphics
+    - HTML5 canvas element can be used to draw graphics on the webpage via javascript
+    - it is a two dimensional rectangular area 
+    - the coardinates of the top-left corner of the canvas are (0,0) which is known as origin.
+
+    - the coordinates at the bottom-right corner are (canvas width,canvas height)
+
+    Draw a line
+    moveTo(x,y), lineTo(x,y), stroke() or fill()
+    lineWidth(),strokeStyle(),fillStyle()
+
+    Draw shapes 
+    sa- starting angle
+    ea- ending angle
+    acw - anti clockwise( optional parameter)
+    arc(x,y,radius,sa,ea,acw) - if it returns true then it will draw an arch in anticlock wise direction
+    , rect(x,y,width,height)
+
+-->
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Canvas demo</title>
+    </head>
+    <body>
+        <canvas id="mycanvas" width="500" height="400"></canvas>
+        <script>
+            let canvas = document.getElementById("mycanvas");
+            let ctx= canvas.getContext("2d");
+            // you get the context from the canvas
+            // change the coordinates using the moveTo()
+                        //.strokeStyle
+                        //.lineWidth
+
+
+            // draw a line
+            ctx.moveTo(50,50);
+            ctx.lineTo(200,50);
+            // ctx.lineTo(50,100);
+            ctx.strokeStyle="blue";
+            ctx.lineWidth=2;
+            ctx.stroke();
+
+
+            //draw a circle
+            ctx.beginPath();
+            ctx.arc(300,300,30,0,2*Math.PI);
+            // Math.PI represents 180 degrees in radians.
+            // the arc starts from 0 radians and ends at PI radians ( so if we want full circle it must be 2 * PI)
+            ctx.fillStyle="red";
+            ctx.fill();
+            ctx.stroke();
+
+            // draw rectangle
+            ctx.beginPath();
+            ctx.rect(50,100,200,100);
+            ctx.fillStyle="yellow";
+            ctx.fill();
+            ctx.strokeStyle="red";
+            ctx.stroke();
+
+            //draw test
+            ctx.font="24px verdama";
+            ctx.fillStyle="green"
+            ctx.fillText("Good morning everyone",50,400)
+        </script>
+    </body>
+    </html>

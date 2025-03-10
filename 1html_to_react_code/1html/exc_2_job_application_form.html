@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="name">Full Name:</label>
+    <input type="text" name="name" id="name" required>
+    <br>
+    <label for="email">Email:</label>
+    <input type="text" placeholder="abc@gmail.com" required>
+    <br>
+    <label for="phoneNumber">PhoneNumber: </label>
+    <input type="number" name="text" id="phonenumber" pattern="[0-9]{5}-[0-9]{5}">
+    <label for="resume">resume</label>
+    <input type="file" name="resume" id="upload">
+    <br>
+    <label for="salary">Expected salary</label>
+    <input type="range" name="salary" id="salary" min="0" max="850000">
+    <br>
+    <label for="experience">Experience</label>
+    <input type="range" name="experience" id="experience" min="0" max="20">
+    <br>
+    <input type="submit" value="Submit">
+</body>
+</html>

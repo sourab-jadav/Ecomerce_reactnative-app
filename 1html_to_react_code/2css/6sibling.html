@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* ~ it will target all the matching siblings that follow */
+        .general ~p{
+            background-color: lightskyblue;
+            padding: 10px;
+            font-size: 22px;
+        }
+        /* + target only the adjcent sibling
+            here we are targetting the immediate sibling of first
+         */
+        .first + .second{
+            color: lightskyblue;
+            background-color: black;
+            font-size: 25px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>general siblings</h1>
+    <div>
+        <p class="general">this para is the first sibling</p>
+        <p>this para will get affected by the sibling selector</p>
+        <p>it will also get affected</p>
+    </div>
+
+    <h2>adjcent siblings</h2>
+    <p class="first">it is the first sibling</p>
+    <p class="second">it will get affected by the adjacent sibling</p>
+    <div class="second">Nope will not get affected by it</div>
+
+</body>
+</html>

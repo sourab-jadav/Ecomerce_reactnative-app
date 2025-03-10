@@ -1,0 +1,42 @@
+/* 
+selectors
+- to format an html page.
+- selectors help us to target the HTML elements for styling
+
+There are few ways to style html pages
+
+1.Inline css
+- it is used to apply css on a single line or element.
+
+
+2.Internal css
+- it can used when we want to apply it on a single document or page.
+
+
+3.External css
+-it is used to apply css to multiple pages or all pages
+
+we use it using the link tag in the head section
+*/
+
+/* types of selectors in css
+1.element selector(type selector)
+    -which selects all the elements of a specific type (e.g. p,body)
+2.id selector
+    - it will target all the elements with specific id
+
+3.class selector (class name should not start with a number)
+    - it will target all the elements with the specific class.
+4.universal selector(wildcard character (*)) can be used
+    -it selects all the elements on a page.
+5.group selector(commas are used to seperate each selector in the group)
+    - it combines some selectors to apply the same styles on multiple elements (e.g.p,h1,div)
+6.Descendent selector
+    - it will select all the elements that are descendents of a specified element
+7.child selector
+    - it targets all the children a specific element
+8. Attribute selector
+    - it targets all the elements with specific attributes or attribute value
+9.Adjacent sibling selector
+    -it targets an element immediately following another element.
+*/

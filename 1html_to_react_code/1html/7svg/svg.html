@@ -1,0 +1,51 @@
+<!-- 
+svg
+    - scalable vector graphics
+    - it is an xml based format for describing vector graphics
+    - it is used in html5 to create graphics 
+        - scalable
+        - interactive
+        - resolution independent
+        - cross-browser compatibility
+
+    - an svg graphic is written directly in the html code.
+    svg elements like
+    circle,svg,rect,line,text etc 
+    are some of the basic elements which are supported here 
+
+rect(x,y,width,height,rx,ry,fill(color),stroke(the color of the outlines),stroke-width,stroke-dasharray)
+
+rx,ry-> are border radius
+
+circle(x,y,radius,fill,storke,stroke-width,opacity)
+
+line(x1,y1,x2,y2) along with these coardination the above coardinates can be used as well
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        svg{
+            border: 2px solid #0000;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>svg demonstration</h1>
+    <svg width="800" height="500">
+        <rect 
+        x="10" y="10" width="200" height="150" rx="10" ry="10" fill="blue" stroke="red" stroke-width="5" opacity="1"/>
+        <circle cx="300" cy="300" r="75" fill="magenta" stroke="black" stroke-width="2.5"/>
+        
+        <line x1="400" y1="400" x2="400" y2="500" stroke="red"/>
+
+        <text x="20" y="200" font-family="verdana" font-size="20" fill="tomato">Hello everyone</text> it gets displayed outside the svg
+    </svg>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!-- 
+Multimedia is the presentation of text, pictures, audio,video etc.
+Multimedia elements like audio and video are stored in media files
+<video> - it allows us to embed video files into an html files
+    parameters:
+    src - it will provde the source path of the video
+    type - WebM, Ogg,MP4 etc
+
+    <audio> - It is used to add audio file into the web page
+        src and type
+    
+        <source> - it is used to locate the path of both video and audio files
+        Attributes
+        1. Controls - it is used to display controls of video or audio in a web page.
+        2. loop - to repeat video or audio once it has been completed
+        3. muted - to mute the video or audio when the page loads 
+        4. poster (Video tag)- it is used to display the poster until the user starts the video.
+        5. width and height(only Video Tag supports)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Demo</title>
+</head>
+<body>
+    <audio controls muted loop > 
+        <!-- adding controls attr to the audio is mandatory -->
+        <source src="cdi.mp3">
+    </audio>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Demo</title>
+</head>
+<body style="margin-top: 25px;">
+    <div style="text-align: center;">
+        <button onclick="playPause()">Play/Pause</button>
+        <button onclick="increaseWidth()">maximize</button>
+        <button onclick="decreaseWidth()">minimize</button>
+        <button onclick="normalSize()">normalize</button>
+    <video controls width="400" id="v1">
+        <source src="myvideo.mp4" type="video/mp4">The Browser does not support the Html5 feature or the video file does not exist.
+    </video>
+    </div>
+    <script>
+        var mv=document.getElementById("v1");
+        function playPause(){
+            if(mv.paused){
+                mv.play();
+            }else{
+                mv.pause();
+            }
+            // now there is no need to provide the controls here
+        }
+        function increaseWidth(){
+            mv.width=900;
+            mv.height=900;
+        }
+        function decreaseWidth(){
+            mv.width=300;
+            mv.height=300;
+        }
+        function normalSize(){
+            mv.width=500;
+            mv.height=500;
+
+        }
+    </script>
+</body>
+</html>

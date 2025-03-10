@@ -1,0 +1,57 @@
+<!-- 
+Geolocation API
+
+- it is used to locate user's geographical position
+
+
+navigator.geolocation.getCurrentPosition(success,error) - used to return the user's position i.e is latitude and longitude
+navigator.geolocation - it ensures that the browser supports the api or not
+
+to obtain the coordinated we can use the position.coords Object which contains latitude and
+longitude
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geolocation api demo</title>
+</head>
+<body>
+    <h1 style="text-align: center; color: red;"></h1>
+    <button onclick="getLocation()">get location</button>
+    <div id="location">
+        <p>click the button to get the location</p>
+        <div id="status"></div>
+        <p id="coords"></p>
+    </div>
+    <script>
+        function getLocation(){
+
+            let coords=document.getElementById('coords');
+            let status=document.getElementById('status')
+
+            if(!navigator.geolocation){
+                coords.textContent="geolocation is not supported";
+                return;
+            }
+
+            navigator.geolocation.getCurrentPosition(success,error);
+
+            function success(position){
+                let latitude=position.coords.latitude;
+                let longitude=position.coords.longitude;
+
+                status.textContent="Location Found : "
+                coords.textContent="Latitude : "+ latitude+ ", Longitutde : "+longitude;
+            }
+            function error(){
+                status.textContent="unable to retrive the location";
+            }
+        }
+    </script>
+    
+</body>
+</html>

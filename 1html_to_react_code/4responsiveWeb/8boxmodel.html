@@ -1,0 +1,128 @@
+<!-- 
+Box Model
+ 
+- it is box that wraps around every HTML element
+- it consists of margins, borders, padding and the actual content.
+ 
+Total Width = width + left padding + right padding + left border + right border
+ 
+Total Height = height + top padding + bottom padding + top border + bottom border
+ 
+margin is usually not counted towards the actual size of the box (it impacts the space outside the box)
+ 
+In a standard CSS box model, the width and height are that of the content box.
+ 
+Any padding and border are then added to get the total size taken by the box.
+ 
+We can get box-sizing: border-box to use the alternative box mdoel.
+ 
+the specified width is the total width including the content area, width, padding and border.
+ 
+if padding is increased it will decrease the content space, the width wont't change
+  -->
+
+
+
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+        h1{
+            text-align: center;
+            color: aqua;
+        }
+        /* the default value for box sizing is content box */
+        .box{
+            width: 300px;
+            padding: 50px;
+            border: 5px solid #4CAF50;
+            margin: 20px auto;
+            background-color: #fff;
+            box-sizing: border-box;
+        }
+        .box-content{
+            background-color: #f9f9f9;
+            padding: 20px;
+            border: 2px solid red;
+        }
+        .info p{
+            margin: 10px 0;
+
+        }
+    </style>
+  </head>
+  <body>
+    <h1>Border Box Demonstration</h1>
+    <div class="box">
+        <div class="box-content">The box uses <strong>box-sizing : border-box</strong></div>
+    </div>
+    <div class="info">
+        <p><b>Width:</b> 300px (includes padding and border)</p>
+        <p><b>Padding:</b> 20px (inside the border)</p>
+        <p><b>Border:</b> 5px (based on the specification)</p>
+        <p><b>Margin:</b> 20px (space outside the border)</p>
+    </div>
+  </body>
+  </html>
+
+
+  <!-- <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+        h1{
+            text-align: center;
+            color: aqua;
+        }
+        /* the default value for box sizing is content box */
+        .box{
+            width: 300px;
+            padding: 40px;
+            border: 5px solid #4CAF50;
+            margin: 20px auto;
+            background-color: #fff;
+            /* this is the default setting here the content area will not change
+             no matter how much padding we apply
+             */
+            box-sizing: content-box;
+        }
+        .box-content{
+            background-color: #f9f9f9;
+            padding: 10px;
+            border: 2px solid red;
+        }
+        .info p{
+            margin: 10px 0;
+
+        }
+    </style>
+  </head>
+  <body>
+    <h1>Border Box Demonstration</h1>
+    <div class="box">
+        <div class="box-content">The box uses <strong>box-sizing : border-box</strong></div>
+    </div>
+    <div class="info">
+        <p><b>Width:</b> 300px (includes padding and border)</p>
+        <p><b>Padding:</b> 20px (inside the border)</p>
+        <p><b>Border:</b> 5px (based on the specification)</p>
+        <p><b>Margin:</b> 20px (space outside the border)</p>
+    </div>
+  </body>
+  </html> -->

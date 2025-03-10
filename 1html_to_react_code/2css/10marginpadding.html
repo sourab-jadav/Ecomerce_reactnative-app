@@ -1,0 +1,150 @@
+<!-- 
+        Margin
+           |
+        Border
+           |
+        Padding
+           |
+           |
+        Content
+    
+    Top,Right,Bottom,Left
+
+    Margin and Padding will help in controlling the spacing inside and around the elements.
+
+    Margins will create space outside the border of an element and will help in effectively
+    pushing the order elements
+
+    so basically it manages the distance between elements
+
+    margin-top, margin-right, margin-bottom, margin-left
+
+    margin collapse(it is not applicable to the left and right margins)
+
+    margin : 20px (margin of all four sides will be 20px)
+
+    margin : 20px 40px; (margin of top and bottom are 20px whereas for right and left it will be 40px)
+
+    margin :10px 20px 40px; (10px for top, 20px for left and right ,40px for bottom)
+
+    margin :10px 20px 40px 50px (top right bottom left)
+
+    margin : auto (it will center an element horizontally within its container)
+
+    padding
+
+    padding lies between the border and the content area.
+    it will create space inside the elements by pushing the content away from the edges of the elements border 
+    Padding will never effect the size of the element as it is part of element's background 
+    Padding-top , padding-right,padding-bottom,padding-left
+
+    shorthands will be similar to margin
+
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: turquoise;
+            margin: 0;
+            padding: 0;
+        }
+        .container{
+            background-color: aquamarine;
+            padding: 20px;
+            margin: 20px;
+            border: 2px solid blue;
+        }
+        .box{
+            background-color: blue;
+            color: white;
+            padding: 35px;
+            margin: 15px;
+            border-radius: 10px;
+        }
+        .box-small-margin{
+            margin:5px;
+        }
+
+        .box-small-large{
+            background-color: blue;
+            margin:5px;
+        }
+        .box-large-margin{
+            background-color: blue;
+            margin: 40px;
+        }
+        .box-small-padding{
+            background-color: blue;
+            padding: 5px;
+        }
+        .box-large-padding{
+            background-color: blue;
+            padding: 50px;
+        }
+        .box-different-margins{
+            margin: 25px 50px 75px 100px;
+        }
+        .box-centered{
+            margin: 0 auto;
+        }
+
+        .box-first{
+            margin-bottom: 50px;
+            background-color: red;
+        }
+        /* here it the space will not become 100px 
+        the space will be 50px only 
+        if both the values are same it will take only single value
+        if both are different it will consider the higher value
+        */
+        .box-second{
+            margin-top: 50px;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <h1>margin and padding demonstration</h1>
+    <div class="container">
+        <h2 class="box">box with default margin and padding </h2>
+        <div>This box has 15px and 35px margin and padding respectively.</div>
+        <h2>Box with Small Margin</h2>
+        <div class="box-small-margin">It has 5px margin</div>
+        <h2>box with large margin</h2>
+        <div class="box-large-margin">it has 40px margin</div>
+
+
+        <h2>box with small padding</h2>
+        <div class="box-small-padding">it has 5px padding</div>
+
+        <h2>box with large padding</h2>
+        <div class="box-large-padding">it has 50px padding</div>
+
+        <h2>box with different margin on all sides</h2>
+        <div class="box-different-margins">
+            it has top-25px,right-50px,bottom- 75px and left-100px margin.
+        </div>
+        <h2>box centered with auto margin</h2>
+        <div class="box-centered">
+            this div will be horizontally centered
+        </div>
+        <h2>margin collapse</h2>
+        <div>
+            This is the first box. it has a bottom margin of 60px
+        </div>
+        <div>
+            This is the second box. it has a bottom margin of 60px
+        </div>
+    </div>
+</body>
+</html>

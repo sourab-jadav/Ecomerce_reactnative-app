@@ -1,0 +1,2 @@
+json-server --watch <json_file>.json--port 3001
+

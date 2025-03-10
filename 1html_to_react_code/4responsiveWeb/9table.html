@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Tables Demonstration</title>
+    <link rel="stylesheet" href="tables.css" />
+    <style>
+body,
+h1,
+h2,
+table,
+th,
+td {
+  margin: 0;
+  padding: 0;
+  border: none;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+ 
+body {
+  padding: 20px;
+  line-height: 1.6;
+}
+ 
+h1,
+h2 {
+  margin-bottom: 20px;
+}
+ 
+ 
+.basic-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+ 
+.basic-table caption {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+ 
+.basic-table th,
+.basic-table td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
+}
+ 
+.basic-table thead {
+  background-color: lightcoral;
+}
+ 
+.basic-table tbody tr:nth-child(even) {
+  background-color: lightgreen;
+}
+ 
+ 
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+ 
+.styled-table caption {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+ 
+.styled-table th,
+.styled-table td {
+  border: 2px solid red;
+  padding: 12px;
+  text-align: center;
+}
+ 
+.styled-table thead {
+  background-color: springgreen;
+  color: white;
+}
+ 
+.styled-table tbody tr:nth-child(even) {
+  background-color: lightskyblue;
+}
+ 
+.styled-table tbody tr:hover {
+  background-color: magenta;
+}
+
+    </style>
+  </head>
+  <body>
+    <h1>CSS Tables Demonstration</h1>
+ 
+    <section>
+      <h2>Basic Table</h2>
+      <table class="basic-table">
+        <caption>
+          Basic Table
+        </caption>
+        <thead>
+          <tr>
+            <th>Header 1</th>
+            <th>Header 2</th>
+            <th>Header 3</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Row 1, Cell 1</td>
+            <td>Row 1, Cell 2</td>
+            <td>Row 1, Cell 3</td>
+          </tr>
+          <tr>
+            <td>Row 2, Cell 1</td>
+            <td>Row 2, Cell 2</td>
+            <td>Row 2, Cell 3</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+ 
+    <section>
+      <h2>Styled Table</h2>
+      <table class="styled-table">
+        <caption>
+          Styled Table
+        </caption>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Country</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sachin Tendulkar</td>
+            <td>51</td>
+            <td>India</td>
+          </tr>
+          <tr>
+            <td>Rahul Dravid</td>
+            <td>52</td>
+            <td>India</td>
+          </tr>
+          <tr>
+            <td>Mathew Hayden</td>
+            <td>55</td>
+            <td>Australia</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </body>
+</html> 
+

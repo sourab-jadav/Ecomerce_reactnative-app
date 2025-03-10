@@ -1,0 +1,28 @@
+/* h1{
+    text-align: center;
+    color: aqua;
+    background-color: black;
+    font-size: 22px;
+}
+
+h2{
+    text-align: center;
+    color: aqua;
+    background-color: black;
+    font-size: 22px;
+} */
+/* this is the way you do grouping */
+h1,h2,h3,p{
+    text-align: center;
+    color: aqua;
+    background-color: black;
+    font-size: 22px;
+}
+
+
+#myid{
+    text-align: center;
+    color: aquamarine;
+    background-color: black;
+    font-size: 25px;
+}

@@ -1,0 +1,47 @@
+<!--
+block level elements 
+- they are the eliments which cannot begin within a line of the HTML element.
+- it takes up the full width of the present element
+- it used for structural layouts
+
+eg:<div> p section article hgroup h1 to h6 etc
+
+    inline level elements
+    - inline elements can begin within a line of the html element
+    - it never starts a new line for the html 
+    - it takes up only the space required for the content
+    - they can break among the lines.
+    - it is used for styling or linking purpose
+    - it can be used to add functionality to a specific part of the element 
+
+    eg: span a b i img etc
+
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+</head>
+<body>
+    <div style="border: 2px solid orange;padding: 10px;">
+        This is a block level element
+    </div>
+    <p style="color: blue; font-family: Verdana, Geneva, Tahoma, sans-serif;font-size: 20px;">
+        It will also beging on a new line another block level element 
+    </p>
+    <p>This is a <span style="color: red;">Red colored text </span>
+    Inside a paragraph
+    </p>
+    <h1>
+        Visit Cricket related site 
+        <!-- title attribute is another general attribute that can be used with any element -->
+        <a href="https://www.cricinfo.com" target="_blank" title="cricinfo website">Cricket Website</a>
+    for more informaton related to cricket
+    </h1>
+</body>
+</html>

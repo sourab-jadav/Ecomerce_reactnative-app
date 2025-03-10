@@ -1,0 +1,87 @@
+<!-- 
+    pseudo elements
+
+    unlike pc, the pe are used to style the specific part of the element whereas the pc are used to style the element
+
+    (::)
+    selector::pseudo-element{
+        property:value
+    }
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* body{
+            margin: 80px;
+        }
+        li::before{
+            content: "Dr. ";
+        }
+        p::after{
+            content: " (L.L.B.)";
+        }
+
+        h1::first-letter{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: bold;
+            font-style: italic;
+            font-size: 45px;
+            color: red;
+        }
+        h2::first-line{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-style: italic;
+            font-size: 1cm;
+            color: blue;
+        } h4::selection{
+            color: magenta;
+            background-color: black;
+            font-size: 20px;
+        } */
+        h1.myclass::first-letter{
+            font-size: 1.5cm;
+            color: red;
+            font-style: italic;
+            font-weight: bolder;
+        }
+        li.Drclass::before{
+            content: "Dr. ";
+        }
+        li.llbclass::after{
+            content: " (L.L.B)"
+        }
+        /* the order of pseudo elements are 
+        link-> visit-> hover-> active->
+        LVHA
+         */
+
+    </style>
+</head>
+<body>
+    <h1 class="myclass">Good Afternoon with Effect</h1>
+    <h1>Good afternoon without effect</h1>
+    <ol>
+        <li class="Drclass">sachin</li>
+        <li class="Drclass">rahul</li>
+        <li class="Drclass">rohit</li>
+        <li class="Drclass">bumrah</li>
+    </ol>
+    <ol>
+        <li class="llbclass">virat</li>
+        <li class="llbclass">gujju</li>
+        <li class="llbclass">rajaram</li>
+        <li class="llbclass">harbajan</li>
+    </ol>
+    <p>kumble</p>
+    <p>yuvraj</p>
+    <h1>learning css</h1>
+    <h2>good afternoon everyone <br> happy leaerning</h2>
+    <h4>this is how the selected works</h4>
+</body>
+</html>

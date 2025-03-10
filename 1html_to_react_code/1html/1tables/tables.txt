@@ -1,0 +1,11 @@
+working with tables 
+
+
+
+<table> it defines a table
+<caption> it describes what table does
+<th> - it is used to create a header cell in a table
+<tr>  - it is used to define a row in a table
+<td> - it is used to define a cell in a table
+<thead> - it is used to group the header content in a table
+<tbody> - it is used to group the body content in a table

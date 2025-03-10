@@ -1,0 +1,37 @@
+export let sectionproducts=[
+    {title:"electronics",
+    data:[{
+        id:1,
+        name:"mobile",
+        price:50000,
+        rating:2,
+        instock:true,
+        category:"Electronics"
+    },{
+        id:2,
+        name:"laptop",
+        price:5000,
+        rating:4,
+        instock:true,
+        category:"electronics"
+    },]
+},
+
+{title:"furniture",
+    data:[{
+        id:1,
+        name:"table",
+        price:5000,
+        rating:2,
+        instock:true,
+        category:"furniture"
+    },{
+        id:2,
+        name:"table",
+        price:5000,
+        rating:4,
+        instock:true,
+        category:"furniture"
+    },]
+}
+]

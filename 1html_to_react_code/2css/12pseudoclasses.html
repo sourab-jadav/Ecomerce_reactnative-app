@@ -1,0 +1,102 @@
+<!-- 
+ pseudo classes
+
+ - they are special keywords that can be added to selectors to target the elements in a specific
+ state or condition
+
+ - it is used to define the state of the element
+
+ - it is applied on a selector for adding special effect on the basis of a particular state of an element
+
+ - a special state includes hovering,clicking,focus,select an element etc.
+
+ - a  pseudo class starts with a semi-colon (:)
+
+ syntax:-
+
+ selector:pseudo-class{
+    property:value;
+ }
+
+ :pseudo-class{
+    property:value
+ }
+
+ some of the pseudo classes are 
+
+ :link
+ :visited
+ :hover
+ :active
+ :focus
+ :first-child
+ :last-child
+ :nth-child()
+ 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo demo</title>
+    <style>
+        li:first-child{
+            color: red;
+            font-size: 25px;
+        }
+        li:last-child{
+            color: turquoise;
+            font-size: 20px;
+            background-color: black;
+
+        }
+        li:nth-child(3){
+            color-scheme: blue;
+        }
+        li:nth-child(even){
+            color: violet;
+            font-size: 25px;
+        }
+        p:first-of-type{
+            background-color: black;
+            color: aquamarine;
+            font-size: 32px;
+            text-align: center;
+        }
+        h4:last-of-type{
+            background-color: black;
+            color: skyblue;
+            font-size: 32px;
+            text-align: center;
+        }
+        input:focus{
+            background-color: black;
+            color: magenta;
+        }
+        button:hover{
+            background-color: red;
+            color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <ol>
+        <li>sachin</li>
+        <li>dravid</li>
+        <li>yuvraj</li>
+        <li>bumrah</li>
+        <li>kumble</li>
+    </ol>
+    <br>
+    <br>
+    <p>Good Afternoon Everyone</p>
+    <p>It will have effect after Lunch Break</p>
+    <h4>happy learning</h4>
+    <h4>i want it to get affected</h4>
+    <br><br>
+    UserName : <input type="text">
+    
+</body>
+</html>

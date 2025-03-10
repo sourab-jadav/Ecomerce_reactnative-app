@@ -1,0 +1,65 @@
+<!-- 
+web storage api in html5 is a mechanism for storing key-value pairs in a web browser.
+
+It is designed to store the data locally within the user's browser
+
+It can be done two ways
+
+
+1.session storage
+2.local storage
+
+1.session storage
+- data will be stored only for the duration of the browser tab or window(ie data is available only during the page session)
+
+- it is cleared once the window or tab is closed 
+- data will not be shared between browser tabs or windows
+- it is used to store nearly 5 mb of data 
+- it is synchornous api
+
+window.sessionStorage
+
+
+2.local storage
+- data will persist until explicitly cleared by the user
+- The data will be available across all pages from the same origin(host,port or protocol)
+- for storing data that nees to persist across sessions(like login,settings,preferences)
+- data will be shared across all the tabs
+- it is also used to store nearly 5mb of data
+- it is synchronous api
+window.localstorage
+
+but it is better than cookies
+interms of storage
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>session storage</title>
+    <script>
+        function clickCounter(){
+            if(typeof(Storage)!="undefined"){
+                if (sessionStorage.clickcount) {
+                    sessionStorage.clickcount = Number(sessionStorage.clickcount) + 1;
+                } else {
+                    sessionStorage.clickcount = 1;
+                }
+                document.getElementById("result").innerHTML = "You have clicked the button " + sessionStorage.clickcount + " time(s) in the session";
+            }else{
+                document.getElementById("result").innerHTML="sorry ,your brwoser does not support web storage"
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>session storage api</h1>
+    <button onclick="clickCounter()">click me</button>
+    <div id="result"> </div>
+    <p>click the button to see the counter increased</p>
+    <p>close the browser of the window and try again, the counter will get reset</p>
+</body>
+</html>
