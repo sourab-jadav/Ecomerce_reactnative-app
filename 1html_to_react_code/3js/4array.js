@@ -72,7 +72,7 @@
 // console.log(arr[0]);
 // console.log(arr[2]);
 // console.log(arr[4]);
-// console.log(arr[1][2]);//L
+// console.log(arr[1][2]);//undefined
 // console.log(arr[2][2]);//undefined
 // console.log(arr[4][4]);//cannot read the properties of undefined
 
@@ -93,63 +93,81 @@
 // console.log(arr[6][1]);//** error ***
 
 
-
+/**
+ * you cannot use subscript [] for negative indexing
+ * you have to use at method
+ */
 
 //                          //    012345                 0,1,2,3,4
 // var arr= new Array(10.45,true,'HELLO',undefined,null,[1,2,3,4,5])
 //                     // 0      1    2       3         4       5     
 // console.log(arr[0]);//works file
-// console.log(arr[5]);
-// console.log(arr[-1]);
-// console.log(arr.at(-1))
-// console.log(arr.at(-6));
+// console.log(arr[5]);//[1,2,3,4,5]
+// console.log(arr[-1]);//undefined
+// console.log(arr.at(-1))//[1,2,3,4,5]
+// console.log(arr.at(-6));//10.45
 // console.log(arr.at(-7));//undefined
 
 // var lang= ['Java','Python','Andriod','C','C++']
+// 
 // console.log(lang);
 // lang[3]="typescript"
 // lang[4]="javascript"
 // console.log(lang);
-
+//
 // lang.push("angular");
 // console.log(lang);//angular added at the end
 
-// lang.pop()
-// console.log(lang);//el removed from the start
 
-// lang.shift()
+// lang.pop()//el removed from the end
+// console.log(lang);
+// lang.shift()//el removed from the start
 // console.log(lang);
 
 // // splice(index,deletecount,elements to be added)
-
 // //doc to be added
-// lang.splice(2,0,"data science")
+// console.log(lang.splice(2,0,"data science")) 
 // console.log(lang)
-// lang.splice(2,1)
+// console.log(lang.splice(2,1)) //it retursn the datascience
 // console.log(lang)
 // lang.splice(0,3)
 // console.log(lang)
 // console.log(0,4);
 // console.log(lang)
-
-
 // lang.splice(0,4);//elements starting from 0 to total count 4 will delete
 
 
-var lang = ['java','python','andriod','c','C++']
-var lang1=['kotlin','dart','angular','swift']
-console.log(lang+lang1);
-console.log(lang.concat(lang1));
-// slice(start_index,end_index(exclusive))
-console.log(lang.slice(2));
-console.log(lang.slice(0,2));
+    /**
+     * slice returns the copy of the given array without changing the original array
+    * 
+    * whereas splice does inplace removal and returns the removed element
+     */
+// var lang = ['java','python','andriod','c','C++']
+// var lang1=['kotlin','dart','angular','swift']
+// console.log(lang+lang1);
+// console.log(lang.concat(lang1));
+// // slice(start_index,end_index(exclusive))
+// console.log(lang);
+// console.log(lang.slice(2));
+// console.log(lang);
+//
+// console.log(lang.slice(0,2));
+// console.log(lang);
+//
 
 //default parameter for join is ,
-var arr=["sachin","Ramesh","Tendulkar"]
-console.log(arr.join());
+//join method also does not modify the array it returns the string
 
+// var arr=["sachin","Ramesh","Tendulkar"]
+// console.log(arr.join('i'))
+// console.log(typeof(arr.join()));
+//
 
-
+/**
+ *NOTE:
+ join and slice returns the modified copy
+ splice does inplace changes and returns only the remove elements
+ */
 
 
 
