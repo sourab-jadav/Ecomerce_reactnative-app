@@ -27,12 +27,25 @@
 // }
 // output: inside the case 1 ; inside the case 3 ; inside the case 2
 
+
+/**
+ * here if
+ *  the selection values is 20
+         * the output is 
+         * default statement got executed
+         * inside the case 1
+         * inside the case 3
+    if the selection value is 3
+        output:
+        inside the case 1 
+        inside the case 3
+ */
 // let selection =3
 // let food=undefined;
 // switch (selection) {
 //     // here once the match is found the next statement will automatically get's executed 
 //     // without checking the case until the break is arrived
-
+//
 //     // the traversal will be 
 //     // first check the case statements if any match is found then it starts executing the lines until the break has arrived
 //     // here it will not execute the default statement as it is above the case that is matched
@@ -112,15 +125,15 @@
  *      - null
  */
 
-if([]){
-    console.log("it is true");
-}
-if (null) {
-    console.log("null is truthy value")
-}
-if (0n) {
-    console.log('we are 10n')
-}
+// if([]){
+//     console.log("it is true");
+// }
+// if (null) {
+//     console.log("null is truthy value")
+// }
+// if (0n) {
+//     console.log('we are 10n')
+// }
 
 /**
  * NaN properties and behaviours
@@ -147,6 +160,12 @@ if (0n) {
 // To check if a value is NaN, you can use the isNaN() or Number.isNaN() functions:
 // isNaN(): Returns true if the value is NaN or will be NaN after coercion to a number. isNaN("hello world"); // true
 // Number.isNaN(): Returns true only if the value is currently NaN. Number.isNaN("hello world"); // false
+console.log(isNaN("this is hello")) //true  as it will be NaN after coercion to a number
+console.log(isNaN(45))//false as it will not be NaN after coercision to a number
+console.log(Number.isNaN(Number("chekcing one one")))//true
+console.log(Number.isNaN("chekcing one one"))//false
+
+
 // Additionally, you can perform a self-comparison to check for NaN:
 // function valueIsNaN(v) {
 // return v !== v;
@@ -169,3 +188,10 @@ if (0n) {
 // Indeterminate Forms: const result = 10 + 0 / 0; console.log(result); // NaN
 // Invalid Arguments in Math Functions: const result = Math.sqrt(-1); console.log(result); // NaN
 // In summary, NaN is a special value in JavaScript that indicates a failed operation on numbers. It is important to check for NaN and handle it appropriately to avoid unexpected results in your code
+
+
+
+/**
+ * NOTE:
+ * 1 -> two NaN values are never equal
+ */
