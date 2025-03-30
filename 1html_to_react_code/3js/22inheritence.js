@@ -28,6 +28,6 @@ class Car extends Vehicle{
 
 var c= new Car();
 c.display()//it will always call display of 
-c.display1();
+c.display();
 console.log(c instanceof Car)
 console.log(c instanceof Vehicle);

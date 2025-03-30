@@ -13,24 +13,24 @@
  * 
  */
 
-function f1(nm,snm,...frnds){
-   return nm,snm,arg
-}
-console.log(f1('sachin','sharma','rahul','rohit','sourav','sehwag'));
+// function f1(nm,snm,...frnds){
+//    return nm,snm,frnds
+// }
+// console.log(f1('sachin','sharma','rahul','rohit','sourav','sehwag'));
 
 
 /**
  * whenever you want to print multiple values put it in []
  */
 function f1(nm,snm,...frnds){
-   return [nm,snm,arg]
+   return [nm,snm,frnds]
 }
 console.log(f1('sachin','sharma','rahul','rohit','sourav','sehwag'));
 console.log(f1()); //[undefined,undefined,[]]
 console.log(f1('sachin'));//['sachin',undefined,[]]
 console.log(f1('sachin','tendulkar'));//['sachin','tendulkar',[]]
 console.log(f1('sachin','sharma','rahul','rohit','sourav','sehwag','pant','bumrah'));//['sachin','sharma',['rahul','sourav','sehwag','pant','bumrah']]
-
+ 
 
 // function f1(nm,...frnds,snm,){//it will give error because snm is unreachable
 //    return [nm,snm,arg]

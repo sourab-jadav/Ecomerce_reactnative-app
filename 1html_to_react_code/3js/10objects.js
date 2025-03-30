@@ -19,15 +19,16 @@ var obj1={
 // console.log(obj1);
 // console.log(obj1.sachin);
 // console.log(obj1['virat']);
-
+//
 // obj1.role='Captain & opening Batsman'
 // console.log(obj1);
+//
+// console.log('role' in obj1);
+// console.log('sachin' in obj1);
+// console.log('rahul' in obj1);
 
-console.log('role' in obj1);
-console.log('sachin' in obj1);
-console.log('rahul' in obj1);
-
-// delete obj1 
+// delete obj1 .sachin //this deletes the property sachine
+// delete obj1  //syntaxError delete of an unquilified identifier 
 // console.log(obj1);//you cannot delete entire object with the delete keyword
 // //you cannot use . notation when there is any special characters in the variable name
 // //or when you are accessing the object dynamically

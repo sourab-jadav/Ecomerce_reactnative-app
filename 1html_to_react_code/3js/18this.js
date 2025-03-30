@@ -10,46 +10,27 @@
  */
 
 
+//js provides the facility to make a function a constructor function
 // function myfunc(msg){
 //     msg=msg
 // }
-// //js provides the facility to make a function a constructor function
-// function myfunc(msg){
-//     msg=msg
-// }
-// var ob=new myfunc()
-// var ob1=new myfunc()
+// var ob=new myfunc(49)
+// var ob1=new myfunc(123)
 // console.log(msg)//error
+// console.log(ob.msg);//undefined
 
 
-// function myfunc(msg){
-//     msg=msg
-// }
-// //js provides the facility to make a function a constructor function
-function myfunc(msg){
-    msg=msg
-    x=75;
-}
-var ob=new myfunc("javascript")
-var ob1=new myfunc("kotlin")
-myfunc("this")
-console.log(x);
-
-console.log(ob);
-
-// console.log(msg)//error
 
 
-// function myfunc(msg){
-//     this.msg=msg //it is not referred with the context of the function
-// }
+
 //js provides the facility to make a function a constructor function
 // function myfunc(msg){
 //     this.msg=msg
 // }
 // var ob=new myfunc("js")
 // var ob1=new myfunc("kotlin")
-// console.log(ob1.msg)//undefined
+// console.log(ob1.msg)//kotlin
+// console.log(ob.msg)//js
 
 
 
@@ -60,8 +41,6 @@ console.log(ob);
 //         return `Jno is ${Jno}\n Name is ${nm}`
 //     }
 // }
-
-
 // console.log(obj1.pd)//it tells pd is function
 // console.log(obj1.pd())//gives error jno is not defined
 
@@ -76,19 +55,27 @@ console.log(ob);
 // }
 // console.log(obj1.Jno)
 // console.log(obj1.nm)
-// console.log(obj1.pd())//gives error jno is not defined
+// console.log(obj1.pd())//this will work fine
 
 
 
 
 
-// var obj1={
-//     Jno:10,
-//     nm:'Sachin Tendulkar',
-//     pd:()=>{
-//         return `Jno is ${this.Jno}\n Name is ${obj1.nm}`//here when using arrow function this is present in the global context
-//     }
-// }
+var obj1={
+    Jno:10,
+    nm:'Sachin Tendulkar',
+    pd:()=>{
+        return `Jno is ${this.Jno}\n Name is ${obj1.nm}`//here when using arrow function this is present in the global context
+    }
+}
 // console.log(obj1.Jno)
 // console.log(obj1.nm)
 // console.log(obj1.pd())//it will not be in the object context,but it will be in global context
+// 
+
+/**
+ * NOTE:
+ * this in arrow function present in obj does not works as expected
+    * 
+    when using objects always use normal functions
+ */

@@ -14,19 +14,22 @@
 // }
 
 
-// var obj={sachin:10,yuvraj:12,virat:18,rohit:45,bumrah:93,dhoni:7}
-// console.log(obj);
+var obj={sachin:10,yuvraj:12,virat:18,rohit:45,bumrah:93,dhoni:7}
+console.log(obj);
 // for(var k in obj)
-//     console.log(`${k} ${k.sachin}`); //you cannot use dynamically
+//     console.log(`${k} ${obj.k}`); //this obj.k will not work here
+for(var k in obj)
+    console.log(`${k} ${obj[k]}`); //this will work
 /**
  * deleting the object
  */
 // delete obj 
-// console.log(obj);
+// console.log(obj); //not possible
 
-// for(var k in obj){
-//     delete obj[k]
-// }
-// console.log(obj);
+for(var k in obj){
+    delete obj[k]
+}
+
+console.log(obj);
 
     

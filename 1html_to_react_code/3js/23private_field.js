@@ -4,6 +4,10 @@
 //when to use # sign
  * 
  */
+    /**
+     * here as you are not using this inside the constructor
+     * hence they will be treated as local variables and not assigned to obj itself
+     */
 // class Car{
 //     constructor(nm,cnum){
 //         nm=nm;
@@ -13,9 +17,12 @@
 //         return `${num}`
 //     }
 //     display(){
-
 //     }
 // }
+// let mycar= new Car('honda','city');
+// console.log(mycar.nm);//undefined
+// console.log(mycar.cnum);//undefined
+
 
 // var c = new Car('Maruti','MH12345')
 // c.displayName()
@@ -34,8 +41,6 @@
 //     }
 //     display(){
 //         console.log(this.#displayCNum());
-        
-
 //     }
 // }
 
@@ -64,8 +69,8 @@ class Car{
 }
 
 // var c = new Car('Maruti','MH12345')
-// c.displayName()
-// console.log(c.#cnum);
-// console.log(c.#displayCNum());
+c.displayName()
+// console.log(c.#cnum);//not allowed
+// console.log(c.#displayCNum());//you cannot access private attributes outside the class
 
-c.display(); //it works
+// c.display(); //it works

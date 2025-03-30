@@ -17,5 +17,5 @@ class Calc{
     }
 }
 var obj = new Calc();
-obj.add(40,50);
+// obj.add(40,50);//will not work
 // obj.mul(20,10);will not work
