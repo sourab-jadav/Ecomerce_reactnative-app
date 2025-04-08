@@ -1,0 +1,29 @@
+interface product{
+    id:number,
+    name:string,
+    branches:string[]
+}
+
+const carnivores:{[key:string]:string[]}={
+    "catfamily":['lion','cat','leapord'],
+    "ratfamily":['rat','bat','lat']
+}
+
+// type Carnivores={
+//     [key:string]:string[]
+// }
+// const carnivores:Carnivores={
+//     "catfamily":['lion','cat','leapord'],
+//     "ratfamily":['rat','bat','lat']
+// }
+export function Child(props:{item:product}){
+    let it=props.item
+    console.log(item name is ${it.name} id is ${it.id} and branches are ${it.branches})
+}
+export function Child2(props:{items:product[]}){
+    let {items}=props 
+    items.map(({id,name},index)=>{
+        console.log(the name passed is ${name} is at index ${index});
+        return id+2;
+    })
+}
