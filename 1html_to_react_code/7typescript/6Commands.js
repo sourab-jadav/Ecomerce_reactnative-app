@@ -1,3 +1,11 @@
+//installing the typescript
+//npm install -g typescript
+//compiling the program
+//tsc <filename.ts>
+//node <filename>.js
+
+
+
 // npx create-expo-app@latest tsrnapp --template blank-typescript  -- to create typescript base react-native project
 // npx expo install react-dom react-native-web @expo/metro-runtime  -- to get the web output of the app
  
